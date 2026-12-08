@@ -3,7 +3,7 @@
 </p>
 
 <p>
-  Hi, I'm <strong>Aangi</strong> — a B.Sc. IT graduate specializing in multi-tier cloud environments, Infrastructure as Code (IaC), and applied AI agents across <strong>GCP, Microsoft Azure, and AWS</strong>. I care just as deeply about <strong>clear communication</strong> as clean architecture, mentoring 100+ students in public speaking and technical clarity.
+  Hi, I'm <strong>Aangi</strong> — a B.Sc. IT graduate working with multi-tier cloud infrastructure and IaC across <strong>GCP, Microsoft Azure, and AWS</strong>, alongside applied <strong>AI agents</strong> (AWS Bedrock, S3 Vectors, Python/FastAPI). I care just as deeply about <strong>clear communication</strong> as clean architecture, mentoring 100+ students in public speaking and technical clarity.
 </p>
 
 <p>
