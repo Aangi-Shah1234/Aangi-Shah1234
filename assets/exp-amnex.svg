@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 132" width="100%" role="img" aria-label="Cloud Intern Amnex Infotechnologies">
+  <rect x="1" y="1" width="438" height="130" rx="10" fill="#faf7f2" stroke="#ded4c5" stroke-width="1.4" />
+  <path d="M1 11 A10 10 0 0 1 11 1 L11 131 A10 10 0 0 1 1 121 Z" fill="#d16047" />
+  <rect x="6" y="1" width="4" height="130" fill="#d16047" />
+
+  <text x="24" y="32" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#264653">Cloud Intern — Amnex Infotechnologies</text>
+  <text x="24" y="52" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#64707a">Jun 2025 – Jun 2026 · Completed · Ahmedabad</text>
+  <text x="24" y="80" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#4a5560">Provisioned GCP &amp; Azure VPCs, VMs, Load Balancers, and</text>
+  <text x="24" y="99" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#4a5560">Bastion; automated via Terraform, GitLab CI/CD, and Grafana.</text>
+</svg>

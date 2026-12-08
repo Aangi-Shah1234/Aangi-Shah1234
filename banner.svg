@@ -1,31 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="100%" role="img" aria-label="Aangi Shah Cloud AI Communication Banner">
-  <rect width="900" height="185" rx="12" fill="#f5efe6" />
-  
-  <circle cx="855" cy="30" r="54" fill="#d16047" opacity="0.9" />
-  <path d="M0 150 C140 120 260 175 430 155 C600 135 760 165 900 135 V185 H0 Z" fill="#264653" />
-  <path d="M0 165 C180 140 340 185 560 160 C720 142 820 170 900 152 V185 H0 Z" fill="#1e3843" opacity="0.55" />
-  <path d="M0 120 C85 110 125 148 195 162 L0 162 Z" fill="#d16047" opacity="0.82" />
+  <rect width="900" height="185" rx="14" fill="#faf7f2" stroke="#e3dacb" stroke-width="1.5" />
 
-  
-  <g stroke="#264653" stroke-width="1.8" fill="none" opacity="0.75">
-    <path d="M72 62 h42 a12 12 0 0 0 0-24 a16 16 0 0 0 -30-6 a12 12 0 0 0 -12 30 z" fill="#fffdf9" />
-    <line x1="93" y1="62" x2="93" y2="105" />
-    <circle cx="93" cy="105" r="3.5" fill="#d16047" stroke="none" />
-    <line x1="93" y1="105" x2="145" y2="105" />
-    <path d="M135 105 h34 a9 9 0 0 0 0-18 a12 12 0 0 0 -22-4 a9 9 0 0 0 -12 22 z" fill="#fffdf9" />
+  <!-- Top-right terracotta sun with subtle rays -->
+  <circle cx="848" cy="36" r="46" fill="#d16047" opacity="0.9" />
+  <g stroke="#d16047" stroke-width="1.5" opacity="0.45">
+    <line x1="785" y1="22" x2="770" y2="18" />
+    <line x1="788" y1="44" x2="772" y2="48" />
+    <line x1="802" y1="68" x2="790" y2="79" />
+    <line x1="824" y1="84" x2="818" y2="98" />
   </g>
 
-  
-  <g stroke="#264653" stroke-width="1.8" fill="none" opacity="0.75">
-    <path d="M715 74 h38 a10 10 0 0 0 0-20 a14 14 0 0 0 -26-5 a10 10 0 0 0 -12 25 z" fill="#fffdf9" />
-    <line x1="734" y1="74" x2="734" y2="112" />
-    <circle cx="734" cy="112" r="3.5" fill="#d16047" stroke="none" />
-    <line x1="734" y1="112" x2="788" y2="112" />
-    <path d="M775 112 h32 a9 9 0 0 0 0-18 a12 12 0 0 0 -22-4 a9 9 0 0 0 -10 22 z" fill="#fffdf9" />
+  <!-- Bottom waves -->
+  <path d="M0 122 C85 112 135 148 215 162 L0 162 Z" fill="#d16047" opacity="0.85" />
+  <path d="M0 148 C140 120 270 172 440 152 C610 132 760 164 900 134 V185 H0 Z" fill="#264653" />
+  <path d="M0 164 C180 140 340 182 560 158 C720 142 820 168 900 150 V185 H0 Z" fill="#1b3540" opacity="0.55" />
+
+  <!-- Left Cloud Architecture Diagram -->
+  <g stroke="#264653" stroke-width="1.8" fill="none" opacity="0.82">
+    <path d="M68 62 h42 a12 12 0 0 0 0-24 a16 16 0 0 0 -30-6 a12 12 0 0 0 -12 30 z" fill="#faf7f2" />
+    <line x1="89" y1="62" x2="89" y2="104" />
+    <circle cx="89" cy="104" r="3.5" fill="#d16047" stroke="none" />
+    <line x1="89" y1="104" x2="144" y2="104" />
+    <path d="M134 104 h34 a9 9 0 0 0 0-18 a12 12 0 0 0 -22-4 a9 9 0 0 0 -12 22 z" fill="#faf7f2" />
   </g>
 
-  
-  <text x="450" y="76" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="3" fill="#264653">AANGI SHAH</text>
-  <text x="450" y="106" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#d16047">Cloud  ·  AI  ·  Communication</text>
-  <text x="450" y="130" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#57636e">GCP · Microsoft Azure · AWS · Terraform · AI Agents · Technical Mentoring</text>
+  <!-- Right Cloud Architecture Diagram -->
+  <g stroke="#264653" stroke-width="1.8" fill="none" opacity="0.82">
+    <path d="M712 72 h38 a10 10 0 0 0 0-20 a14 14 0 0 0 -26-5 a10 10 0 0 0 -12 25 z" fill="#faf7f2" />
+    <line x1="731" y1="72" x2="731" y2="110" />
+    <circle cx="731" cy="110" r="3.5" fill="#d16047" stroke="none" />
+    <line x1="731" y1="110" x2="786" y2="110" />
+    <path d="M774 110 h32 a9 9 0 0 0 0-18 a12 12 0 0 0 -22-4 a9 9 0 0 0 -10 22 z" fill="#faf7f2" />
+  </g>
+
+  <!-- Center Typography -->
+  <text x="450" y="74" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="3" fill="#264653">AANGI SHAH</text>
+  <text x="450" y="103" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#d16047">Cloud  ·  AI  ·  Communication</text>
+  <text x="450" y="128" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#4a5560">GCP · Microsoft Azure · AWS · Terraform · AI Agents · Mentoring</text>
 </svg>

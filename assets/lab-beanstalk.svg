@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 92" width="100%" role="img" aria-label="HA Beanstalk and RDS Architecture">
+  <rect x="1" y="1" width="288" height="90" rx="10" fill="#faf7f2" stroke="#ded4c5" stroke-width="1.4" />
+  <text x="16" y="34" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#264653">HA Beanstalk &amp; RDS Architecture</text>
+  <rect x="16" y="48" width="156" height="24" rx="6" fill="#f0e9de" />
+  <text x="94" y="64" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4a5560">Beanstalk · RDS · Docker</text>
+</svg>
