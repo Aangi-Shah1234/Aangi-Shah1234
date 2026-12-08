@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 32" width="116" height="32" role="img" aria-label="LinkedIn">
-  <rect x="1" y="1" width="114" height="30" rx="8" fill="#faf7f2" stroke="#ded4c5" />
+  <rect x="1" y="1" width="114" height="30" rx="8" fill="#f5efe6" stroke="#d5c7b4" />
   <rect x="12" y="9" width="14" height="14" rx="3" fill="#d16047" />
   <text x="19" y="19.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="800" fill="#faf7f2">in</text>
   <text x="68" y="20.5" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#264653">LinkedIn ↗</text>

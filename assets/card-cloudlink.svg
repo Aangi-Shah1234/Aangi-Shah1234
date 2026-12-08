@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 165" width="100%" role="img" aria-label="CloudLink Telemetry">
-  <rect x="1" y="1" width="438" height="163" rx="12" fill="#faf7f2" stroke="#ded4c5" stroke-width="1.5" />
+  <rect x="1" y="1" width="438" height="163" rx="12" fill="#f5efe6" stroke="#d5c7b4" stroke-width="1.5" />
   <text x="20" y="34" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#264653">CloudLink Telemetry</text>
-  <rect x="304" y="16" width="116" height="24" rx="12" fill="#f5efe6" stroke="#ded4c5" />
+  <rect x="304" y="16" width="116" height="24" rx="12" fill="#faf7f2" stroke="#d5c7b4" />
   <text x="362" y="32" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#264653">Outskill · Top 1%</text>
 
   <text x="20" y="64" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#4a5560">URL shortener &amp; demographics tracker featuring real-time</text>
   <text x="20" y="83" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#4a5560">click metrics, geographic telemetry, expiring links, and</text>
   <text x="20" y="102" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#4a5560">automated DB cleanup.</text>
 
-  <rect x="20" y="122" width="166" height="24" rx="6" fill="#f0e9de" />
+  <rect x="20" y="122" width="166" height="24" rx="6" fill="#e8dfd0" />
   <text x="103" y="138" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#264653">React · Flask · MongoDB</text>
   <text x="420" y="138" text-anchor="end" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#d16047">Live Demo ↗</text>
 </svg>

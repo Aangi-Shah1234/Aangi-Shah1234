@@ -15,6 +15,7 @@
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" /><br/>
   <a href="https://careone-jx3z.onrender.com/"><img src="./assets/card-careone.svg" alt="CareOne — Eldercare AI" width="48.5%" /></a>&nbsp;&nbsp;<a href="https://cloudlink-pu0l.onrender.com/"><img src="./assets/card-cloudlink.svg" alt="CloudLink Telemetry" width="48.5%" /></a><br/>
+  <img src="./assets/spacer.svg" alt="" width="100%" /><br/>
   <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/card-kitchen.svg" alt="Kitchen Hygiene Sentry" width="48.5%" /></a>&nbsp;&nbsp;<a href="https://roadmap-ai-aashah.onslate.in/"><img src="./assets/card-roadmap.svg" alt="Roadmap.ai" width="48.5%" /></a>
 </p>
 
@@ -23,6 +24,7 @@
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" /><br/>
   <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-azure.svg" alt="Secure Three-Tier Azure Infra" width="32%" /></a>&nbsp;&nbsp;<a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-terraform.svg" alt="Automating Multi-VM Deploys" width="32%" /></a>&nbsp;&nbsp;<a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-hr-ai.svg" alt="Enterprise HR AI Assistant" width="32%" /></a><br/>
+  <img src="./assets/spacer.svg" alt="" width="100%" /><br/>
   <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-s3vectors.svg" alt="S3 Vectors + Athena Hybrid Agent" width="32%" /></a>&nbsp;&nbsp;<a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-observability.svg" alt="Hardened Deploy & Observability" width="32%" /></a>&nbsp;&nbsp;<a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-beanstalk.svg" alt="HA Beanstalk & RDS Architecture" width="32%" /></a>
 </p>
 
