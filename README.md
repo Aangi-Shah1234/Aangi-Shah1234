@@ -12,67 +12,41 @@
 
 ### Featured AI & Full-Stack Projects
 
-<p>
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
 <p align="center">
-  <a href="https://careone-jx3z.onrender.com/"><img src="./assets/card-careone.svg" alt="CareOne — Eldercare AI" width="49%" /></a>
-  <a href="https://cloudlink-pu0l.onrender.com/"><img src="./assets/card-cloudlink.svg" alt="CloudLink Telemetry" width="49%" /></a>
-</p>
-<p align="center">
-  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/card-kitchen.svg" alt="Kitchen Hygiene Sentry" width="49%" /></a>
-  <a href="https://roadmap-ai-aashah.onslate.in/"><img src="./assets/card-roadmap.svg" alt="Roadmap.ai" width="49%" /></a>
+  <img src="./assets/divider.svg" alt="" width="100%" /><br/>
+  <a href="https://careone-jx3z.onrender.com/"><img src="./assets/card-careone.svg" alt="CareOne — Eldercare AI" width="48.5%" /></a>&nbsp;&nbsp;<a href="https://cloudlink-pu0l.onrender.com/"><img src="./assets/card-cloudlink.svg" alt="CloudLink Telemetry" width="48.5%" /></a><br/>
+  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/card-kitchen.svg" alt="Kitchen Hygiene Sentry" width="48.5%" /></a>&nbsp;&nbsp;<a href="https://roadmap-ai-aashah.onslate.in/"><img src="./assets/card-roadmap.svg" alt="Roadmap.ai" width="48.5%" /></a>
 </p>
 
 ### Cloud, DevOps & Security Labs
 
-<p>
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
 <p align="center">
-  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-azure.svg" alt="Secure Three-Tier Azure Infra" width="32.5%" /></a>
-  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-terraform.svg" alt="Automating Multi-VM Deploys" width="32.5%" /></a>
-  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-hr-ai.svg" alt="Enterprise HR AI Assistant" width="32.5%" /></a>
-</p>
-<p align="center">
-  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-s3vectors.svg" alt="S3 Vectors + Athena Hybrid Agent" width="32.5%" /></a>
-  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-observability.svg" alt="Hardened Deploy & Observability" width="32.5%" /></a>
-  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-beanstalk.svg" alt="HA Beanstalk & RDS Architecture" width="32.5%" /></a>
+  <img src="./assets/divider.svg" alt="" width="100%" /><br/>
+  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-azure.svg" alt="Secure Three-Tier Azure Infra" width="32%" /></a>&nbsp;&nbsp;<a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-terraform.svg" alt="Automating Multi-VM Deploys" width="32%" /></a>&nbsp;&nbsp;<a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-hr-ai.svg" alt="Enterprise HR AI Assistant" width="32%" /></a><br/>
+  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-s3vectors.svg" alt="S3 Vectors + Athena Hybrid Agent" width="32%" /></a>&nbsp;&nbsp;<a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-observability.svg" alt="Hardened Deploy & Observability" width="32%" /></a>&nbsp;&nbsp;<a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/lab-beanstalk.svg" alt="HA Beanstalk & RDS Architecture" width="32%" /></a>
 </p>
 
 ### Experience & Communication
 
-<p>
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
 <p align="center">
-  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/exp-amnex.svg" alt="Cloud Intern — Amnex Infotechnologies" width="49%" /></a>
-  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/exp-mentorship.svg" alt="Communication & Mentorship — Dipti Shah's Institute & J.B Girl's Hostel" width="49%" /></a>
+  <img src="./assets/divider.svg" alt="" width="100%" /><br/>
+  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/exp-amnex.svg" alt="Cloud Intern — Amnex Infotechnologies" width="48.5%" /></a>&nbsp;&nbsp;<a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/exp-mentorship.svg" alt="Communication & Mentorship — Dipti Shah's Institute & J.B Girl's Hostel" width="48.5%" /></a>
 </p>
 
 ### Certifications
 
 <p>
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
-<p>
+  <img src="./assets/divider.svg" alt="" width="100%" /><br/>
   <img src="./assets/certs.svg" alt="Microsoft AZ-900, AWS Cloud Quest: GenAI, BeSA Agentic AI on AWS, AWS Academy Cloud Foundations, AI Agents with MCP, NPTEL Cloud & Distributed Systems, AWS Technical Essentials, Python for Beginners, Generative AI Mastermind" width="100%" />
 </p>
 
 ### Connect
 
 <p>
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
-<p>
-  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/connect-portfolio.svg" alt="Portfolio" /></a>
-  <a href="https://portfolio-project-seven-ochre.vercel.app/Aangi_Shah_Resume.pdf"><img src="./assets/connect-resume.svg" alt="Resume PDF" /></a>
-  <a href="https://www.linkedin.com/in/aangi-shah-935a91300/"><img src="./assets/connect-linkedin.svg" alt="LinkedIn" /></a>
-  <a href="https://gitlab.com/aangi3shah"><img src="./assets/connect-gitlab.svg" alt="GitLab" /></a>
+  <img src="./assets/divider.svg" alt="" width="100%" /><br/>
+  <a href="https://portfolio-project-seven-ochre.vercel.app/"><img src="./assets/connect-portfolio.svg" alt="Portfolio" /></a>&nbsp;
+  <a href="https://portfolio-project-seven-ochre.vercel.app/Aangi_Shah_Resume.pdf"><img src="./assets/connect-resume.svg" alt="Resume PDF" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/aangi-shah-935a91300/"><img src="./assets/connect-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://gitlab.com/aangi3shah"><img src="./assets/connect-gitlab.svg" alt="GitLab" /></a>&nbsp;
   <a href="mailto:aangi3shah@gmail.com"><img src="./assets/connect-email.svg" alt="Email" /></a>
 </p>
